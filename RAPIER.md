@@ -1,6 +1,10 @@
 # Rapier
 
-[Guy Windsor: I want to learn rapier](https://www.guywindsor.net/2026/08/start-here/#I_want_to_learn_rapier)
+## SWORDSCHOOL
+1. [Guy Windsor: I want to learn rapier](https://www.guywindsor.net/2026/08/start-here/#I_want_to_learn_rapier)
+2. [Training with the Rapier: Capoferro](https://wiki.swordschool.com/wiki/Training_with_the_Rapier:_Capoferro)
+3. [Teachable](https://swordschool.teachable.com)
+4. [Vimeo](https://vimeo.com/swordschool)
 
 ## How to hold a rapier
 1. [How to hold the rapier](https://davidbiggs.substack.com/p/how-to-hold-the-rapier)
@@ -8,9 +12,5 @@
 3. [Grip Size and Gripping the Sword](https://www.arms-n-armor.com/blogs/news/grip-size-and-gripping-the-sword)
 4. [Thibault’s grip](https://blog.subcaelo.net/ensis/thibaults-grip/)
 
-## Kursy online
-1. https://swordschool.teachable.com
-2. https://vimeo.com/swordschool
-
-## video
+## Video
 1. [Italian Rapier Techniques Starter Set](https://www.youtube.com/watch?v=uNdPlkBCnrc)
