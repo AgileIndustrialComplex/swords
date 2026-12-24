@@ -8,3 +8,6 @@
 ## kursy online itd
 1. https://swordschool.teachable.com
 2. https://vimeo.com/swordschool
+
+## video
+1. [Italian Rapier Techniques Starter Set](https://www.youtube.com/watch?v=uNdPlkBCnrc)
