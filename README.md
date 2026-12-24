@@ -6,3 +6,4 @@
 
 ## kursy online itd
 1. https://swordschool.teachable.com
+2. https://vimeo.com/swordschool
