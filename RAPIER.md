@@ -14,3 +14,6 @@
 
 ## Video
 1. [Italian Rapier Techniques Starter Set](https://www.youtube.com/watch?v=uNdPlkBCnrc)
+
+## Misc
+1. [What is a rapier, anyway?](https://davidbiggs.substack.com/p/what-is-a-rapier-anyway)
