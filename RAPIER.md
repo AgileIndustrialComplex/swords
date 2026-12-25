@@ -20,3 +20,4 @@
 ## Misc
 1. [What is a rapier, anyway?](https://davidbiggs.substack.com/p/what-is-a-rapier-anyway)
 2. [How To Wield A Viking Sword](https://youtu.be/T8vgM1j2beE?si=1Zimbl4Nsg4ce6Rw)
+3. https://wiktenauer.com/wiki/F%C3%BChlen
