@@ -13,6 +13,7 @@
 3. [Grip Size and Gripping the Sword](https://www.arms-n-armor.com/blogs/news/grip-size-and-gripping-the-sword)
 4. [Thibault’s grip](https://blog.subcaelo.net/ensis/thibaults-grip/)
 5. [Medieval Sword Grip Size](https://www.arms-n-armor.com/blogs/news/medieval-sword-grip-size?)
+6. [Gripping the Sword and Changing Grips](https://www.historiccombat.com/gerard-thibault/gripping-the-sword-and-changing-grips/)
 
 ## Video
 1. [Italian Rapier Techniques Starter Set](https://www.youtube.com/watch?v=uNdPlkBCnrc)
