@@ -30,3 +30,4 @@
 3. https://wiktenauer.com/wiki/F%C3%BChlen
 4. https://www.arms-n-armor.com/collections/rapier
 5. https://www.youtube.com/watch?v=cwi3WwGJ-1k
+6. https://www.historiccombat.com/purpose-oriented-training/control-point-anatomical-model/
