@@ -18,6 +18,9 @@
 ## Video
 1. [Italian Rapier Techniques Starter Set](https://www.youtube.com/watch?v=uNdPlkBCnrc)
 
+## Thibault
+1. https://www.historiccombat.com/gerard-thibault/
+
 ## Bookz
 1. https://www.amazon.com/dp/B0F1WZ2QLY
 
