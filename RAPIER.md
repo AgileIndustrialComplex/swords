@@ -34,3 +34,4 @@
 4. https://www.arms-n-armor.com/collections/rapier
 5. https://www.youtube.com/watch?v=cwi3WwGJ-1k
 6. https://www.historiccombat.com/purpose-oriented-training/control-point-anatomical-model/
+7. https://myarmoury.com/feature_arms_rapier.html
