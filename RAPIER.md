@@ -24,6 +24,9 @@
 ## Bookz
 1. https://www.amazon.com/dp/B0F1WZ2QLY
 
+## Movement
+1. https://www.historiccombat.com/purpose-oriented-training/four-degrees-of-extension-exercise/
+
 ## Misc
 1. [What is a rapier, anyway?](https://davidbiggs.substack.com/p/what-is-a-rapier-anyway)
 2. [How To Wield A Viking Sword](https://youtu.be/T8vgM1j2beE?si=1Zimbl4Nsg4ce6Rw)
